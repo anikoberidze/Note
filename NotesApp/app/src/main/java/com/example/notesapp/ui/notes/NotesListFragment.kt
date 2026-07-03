@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.findNavController
+import androidx.navigation.fragment.navArgs
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.notesapp.NotesApplication
 import com.example.notesapp.data.Note
@@ -25,7 +26,7 @@ class NotesListFragment : Fragment() {
         NotesViewModelFactory((requireActivity().application as NotesApplication).repository)
     }
 
-    private val args: NotesListFragmentArgs by androidx.navigation.fragment.navArgs()
+    private val args: NotesListFragmentArgs by navArgs()
 
     private lateinit var adapter: NotesAdapter
 
