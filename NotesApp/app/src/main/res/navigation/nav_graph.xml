@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res/auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/notesListFragment">
+
+    <fragment
+        android:id="@+id/notesListFragment"
+        android:name="com.example.notesapp.ui.notes.NotesListFragment"
+        android:label="@string/nav_all_notes"
+        tools:layout="@layout/fragment_notes_list"
+        xmlns:tools="http://schemas.android.com/tools">
+
+        <argument
+            android:name="showFavoritesOnly"
+            app:argType="boolean"
+            android:defaultValue="false" />
+
+        <action
+            android:id="@+id/action_notesListFragment_to_addEditNoteFragment"
+            app:destination="@id/addEditNoteFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditNoteFragment"
+        android:name="com.example.notesapp.ui.addedit.AddEditNoteFragment"
+        android:label="@string/add_note"
+        tools:layout="@layout/fragment_add_edit_note"
+        xmlns:tools="http://schemas.android.com/tools">
+
+        <argument
+            android:name="noteId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.notesapp.ui.about.AboutFragment"
+        android:label="@string/nav_about"
+        tools:layout="@layout/fragment_about"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+</navigation>

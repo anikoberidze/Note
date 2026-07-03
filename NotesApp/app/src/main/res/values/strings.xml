@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ჩემი ჩანაწერები</string>
+    <string name="drawer_open">მენიუს გახსნა</string>
+    <string name="drawer_close">მენიუს დახურვა</string>
+
+    <string name="nav_all_notes">ყველა ჩანაწერი</string>
+    <string name="nav_favorites">ფავორიტები</string>
+    <string name="nav_about">აპლიკაციის შესახებ</string>
+
+    <string name="hint_title">სათაური</string>
+    <string name="hint_content">ტექსტი</string>
+    <string name="btn_save">შენახვა</string>
+    <string name="add_note">ახალი ჩანაწერი</string>
+    <string name="edit_note">ჩანაწერის რედაქტირება</string>
+
+    <string name="empty_list">ჩანაწერები არ მოიძებნა</string>
+    <string name="delete">წაშლა</string>
+    <string name="listen">ხმამაღლა წაკითხვა</string>
+    <string name="favorite">ფავორიტებში დამატება</string>
+
+    <string name="about_text">"ეს აპლიკაცია — \"ჩემი ჩანაწერები\" — არის მარტივი Notes აპლიკაცია, რომელიც საშუალებას აძლევს მომხმარებელს შექმნას, დაარედაქტიროს, წაშალოს და ფავორიტებში მონიშნოს ტექსტური ჩანაწერები.\n\nყველა ჩანაწერი ინახება ლოკალურად Room ბაზაში, ხოლო აპლიკაციას აქვს ჩაშენებული ტექსტიდან ხმის სინთეზის (Text-to-Speech) ფუნქცია, რომელიც ჩანაწერს ხმამაღლა გიკითხავთ."</string>
+</resources>
